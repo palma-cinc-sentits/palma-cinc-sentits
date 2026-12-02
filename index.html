@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palma en cinc sentits · Ruta literària</title>
+<meta name="description" content="Ruta literària de 4t d&#x27;ESO per Palma: cinc aturades, cinc sentits.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="imatges/icona.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&amp;family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&amp;display=swap">
+<link rel="stylesheet" href="estils/estil.css">
+<script>try{var p=JSON.parse(localStorage.getItem("p5s-preferencies"))||{};if(p.sol)document.documentElement.classList.add("sol");if(p.gran)document.documentElement.classList.add("gran")}catch(e){}</script>
+</head>
+<body>
+<a class="salta" href="#contingut">Vés al contingut</a>
+<header class="cap">
+  <div class="cap__in">
+    <a class="marca" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 21C8 11 24 11 27 21" fill="none" stroke="#C9BBA3" stroke-width="1.6" stroke-dasharray="1.5 2.5" stroke-linecap="round"/><circle cx="5" cy="21" r="3.6" fill="#1F5F8B"/><circle cx="10" cy="13.6" r="3.6" fill="#8A4B14"/><circle cx="16" cy="11" r="3.6" fill="#4A6619"/><circle cx="22" cy="13.6" r="3.6" fill="#6B3D8A"/><circle cx="27" cy="21" r="3.6" fill="#8A2F4D"/></svg><span>Palma en cinc sentits</span></a>
+    <nav class="menu" id="menu" aria-label="Menú principal"><ul><li><a href="index.html" aria-current="page">Inici</a></li><li><a href="index.html#ruta">La ruta</a></li><li><a href="recursos.html">Recursos literaris</a></li><li><a href="despres.html">Després de la ruta</a></li></ul></nav>
+    <div class="eines">
+      <button class="boto-eina" id="b-sol" type="button" aria-pressed="false" title="Més contrast per llegir a ple sol"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.9 4.9l1.4 1.4"/><path d="M17.7 17.7l1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.9 19.1l1.4-1.4"/><path d="M17.7 6.3l1.4-1.4"/></svg><span class="eina-text">Llum forta</span></button>
+      <button class="boto-eina" id="b-lletra" type="button" aria-pressed="false" title="Lletra més gran"><span aria-hidden="true">A+</span><span class="nomes-lector">Lletra gran</span></button>
+      <button class="boto-eina" id="b-menu" type="button" aria-expanded="false" aria-controls="menu"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg><span class="nomes-lector">Menú</span></button>
+    </div>
+  </div>
+</header>
+<nav class="sentits" aria-label="Les cinc aturades"><ol><li data-s="vista"><a href="vista.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg><span><span class="sentits__num">1. </span>Vista</span></a></li><li data-s="tacte"><a href="tacte.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg><span><span class="sentits__num">2. </span>Tacte</span></a></li><li data-s="gust"><a href="gust.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg><span><span class="sentits__num">3. </span>Gust</span></a></li><li data-s="oida"><a href="oida.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg><span><span class="sentits__num">4. </span>Oïda</span></a></li><li data-s="olfacte"><a href="olfacte.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg><span><span class="sentits__num">5. </span>Olfacte</span></a></li></ol></nav>
+<div class="avis" role="status" data-opcional="avis" hidden><p data-text></p></div>
+<main id="contingut">
+<section class="portada">
+<div class="contenidor portada__graella">
+<div>
+<p class="avantitol">Ruta literària · 4t d'ESO</p>
+<h1>Palma en cinc sentits</h1>
+<p class="entrada">No cercam descriure Palma tal com és: volem mostrar com es pot <strong>percebre</strong>, <strong>imaginar</strong> i <strong>transformar</strong>.</p>
+<p>Farem cinc aturades pel centre de la ciutat. A cada una, un sentit serà el protagonista i hi experimentarem amb diferents gèneres, llengües i llenguatges.</p>
+<div class="botons">
+<a class="boto" href="vista.html">Comença per la primera aturada <svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+<a class="boto boto--clar" href="#practic">Què he de dur?</a>
+</div>
+</div>
+<figure class="mapa">
+<svg viewBox="0 0 600 440" role="group" aria-labelledby="mapa-titol">
+<title id="mapa-titol">Esquema de la ruta: de l'edifici GESA al mercat de l'Olivar, passant per la murada, els Jardins del Rei i es Born</title>
+<path class="mapa__mar" d="M0 352 C 90 338, 170 372, 270 362 S 470 340, 600 356 V440 H0 Z"/>
+<text class="mapa__etiqueta" x="560" y="418" text-anchor="end">la mar</text>
+<path class="mapa__cami" d="M540 318 C 470 346, 395 336, 330 320 C 280 308, 240 292, 212 252 C 185 215, 160 178, 172 140 C 195 95, 280 80, 346 92"/>
+<g aria-hidden="true" transform="translate(560 64)"><path d="M0 -22 L8 4 L0 -2 L-8 4 Z" fill="#4F4A42"/><text x="0" y="24" text-anchor="middle" style="font:700 17px var(--text);fill:#4F4A42">N</text></g>
+<a href="vista.html" data-s="vista"><title>Aturada 1: Vista, Edifici GESA</title><circle class="mapa__punt" cx="540" cy="318" r="26" style="fill:var(--c)"/><text class="mapa__num" x="540" y="318">1</text><text class="mapa__sentit" x="522" y="245" text-anchor="middle" style="fill:var(--c)">Vista</text><text class="mapa__lloc" x="522" y="270" text-anchor="middle">Edifici GESA</text></a><a href="tacte.html" data-s="tacte"><title>Aturada 2: Tacte, La murada</title><circle class="mapa__punt" cx="330" cy="320" r="26" style="fill:var(--c)"/><text class="mapa__num" x="330" y="320">2</text><text class="mapa__sentit" x="330" y="374" text-anchor="middle" style="fill:var(--c)">Tacte</text><text class="mapa__lloc" x="330" y="398" text-anchor="middle">La murada</text></a><a href="gust.html" data-s="gust"><title>Aturada 3: Gust, Jardins del Rei</title><circle class="mapa__punt" cx="212" cy="252" r="26" style="fill:var(--c)"/><text class="mapa__num" x="212" y="252">3</text><text class="mapa__sentit" x="174" y="249" text-anchor="end" style="fill:var(--c)">Gust</text><text class="mapa__lloc" x="174" y="274" text-anchor="end">Jardins del Rei</text></a><a href="oida.html" data-s="oida"><title>Aturada 4: Oïda, Es Born</title><circle class="mapa__punt" cx="172" cy="140" r="26" style="fill:var(--c)"/><text class="mapa__num" x="172" y="140">4</text><text class="mapa__sentit" x="134" y="137" text-anchor="end" style="fill:var(--c)">Oïda</text><text class="mapa__lloc" x="134" y="162" text-anchor="end">Es Born</text></a><a href="olfacte.html" data-s="olfacte"><title>Aturada 5: Olfacte, Mercat de l&#x27;Olivar</title><circle class="mapa__punt" cx="346" cy="92" r="26" style="fill:var(--c)"/><text class="mapa__num" x="346" y="92">5</text><text class="mapa__sentit" x="382" y="87" text-anchor="start" style="fill:var(--c)">Olfacte</text><text class="mapa__lloc" x="382" y="112" text-anchor="start">Mercat de l&#x27;Olivar</text></a>
+</svg>
+<figcaption><span>Esquema orientatiu, no a escala.</span><a href="https://www.google.com/maps/dir/?api=1&amp;origin=39.564219%2C2.660278&amp;destination=Mercat%20de%20l%27Olivar%2C%20Palma&amp;waypoints=Murada%20de%20Palma%2C%20Parc%20de%20la%20Mar%2C%20Palma%7CS%27Hort%20del%20Rei%2C%20Palma%7CPasseig%20des%20Born%2C%20Palma&amp;travelmode=walking">Obre la ruta al mapa</a></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="seccio seccio--tint" id="ruta" aria-labelledby="titol-ruta">
+<div class="contenidor">
+<div class="seccio__cap"><h2 id="titol-ruta">La ruta</h2><p>Cinc aturades, cinc sentits.</p></div>
+<ol class="ruta"><li data-s="vista">
+<a class="parada" href="vista.html" data-estat="vista">
+<span class="parada__icona"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg></span>
+<span class="parada__cos">
+<span class="parada__sentit">1. Vista</span>
+<span class="parada__lloc">Edifici GESA</span>
+<span class="parada__temps"><span data-c="aturades.vista.temps">Per confirmar</span></span>
+<span class="feta-marca"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Feta</span>
+</span></a></li><li data-s="tacte">
+<a class="parada" href="tacte.html" data-estat="tacte">
+<span class="parada__icona"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+<span class="parada__cos">
+<span class="parada__sentit">2. Tacte</span>
+<span class="parada__lloc">La murada</span>
+<span class="parada__temps"><span data-c="aturades.tacte.temps">Per confirmar</span></span>
+<span class="feta-marca"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Feta</span>
+</span></a></li><li data-s="gust">
+<a class="parada" href="gust.html" data-estat="gust">
+<span class="parada__icona"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg></span>
+<span class="parada__cos">
+<span class="parada__sentit">3. Gust</span>
+<span class="parada__lloc">Jardins del Rei</span>
+<span class="parada__temps"><span data-c="aturades.gust.temps">Per confirmar</span></span>
+<span class="feta-marca"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Feta</span>
+</span></a></li><li data-s="oida">
+<a class="parada" href="oida.html" data-estat="oida">
+<span class="parada__icona"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg></span>
+<span class="parada__cos">
+<span class="parada__sentit">4. Oïda</span>
+<span class="parada__lloc">Es Born</span>
+<span class="parada__temps"><span data-c="aturades.oida.temps">Per confirmar</span></span>
+<span class="feta-marca"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Feta</span>
+</span></a></li><li data-s="olfacte">
+<a class="parada" href="olfacte.html" data-estat="olfacte">
+<span class="parada__icona"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg></span>
+<span class="parada__cos">
+<span class="parada__sentit">5. Olfacte</span>
+<span class="parada__lloc">Mercat de l&#x27;Olivar</span>
+<span class="parada__temps"><span data-c="aturades.olfacte.temps">Per confirmar</span></span>
+<span class="feta-marca"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Feta</span>
+</span></a></li></ol>
+<button class="reinicia" id="reinicia" type="button" hidden>Esborra les marques d'aturada feta</button>
+</div>
+</section>
+
+<section class="seccio" aria-labelledby="titol-com">
+<div class="contenidor">
+<h2 id="titol-com">Com funciona</h2>
+<div class="graella">
+<div class="caixa caixa--suau"><h3><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><path d="M9.5 10a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0"/></svg>A cada aturada</h3><p>Obre la pàgina del sentit: hi trobaràs el repte, els passos que has de seguir, què has de fer i l'objectiu literari.</p></div>
+<div class="caixa caixa--suau"><h3><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 3l4 4L8 20l-5 1 1-5z"/></svg>En paper</h3><p>Els textos els escriuràs en paper. Aquest web és la guia: consulta'l, però escriu i dibuixa al teu full. Cada aturada té una versió imprimible amb espai per escriure.</p></div>
+<div class="caixa caixa--suau"><h3><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2"/></svg>En català o en castellà</h3><p>Cada aturada indica en quina llengua has de fer la producció. Si tens dubtes amb un recurs literari, consulta <a href="recursos.html">Recursos literaris</a>.</p></div>
+</div>
+</div>
+</section>
+
+<section class="seccio" id="practic" aria-labelledby="titol-practic">
+<div class="contenidor">
+<h2 id="titol-practic">Informació pràctica</h2>
+<div class="graella">
+<div class="caixa">
+<h3><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v16H4z"/><path d="M4 10h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg>Quan i com</h3>
+<dl class="dades">
+<div><dt>Data</dt><dd data-c="data">Setmana del 22 al 25 de febrer de 2027 (dia per confirmar)</dd></div>
+<div><dt>Sortida</dt><dd data-c="sortida">Per confirmar</dd></div>
+<div><dt>Tornada</dt><dd data-c="tornada">Per confirmar</dd></div>
+<div><dt>Organització</dt><dd>Treballarem en tres grups, però farem tota la ruta junts.</dd></div>
+</dl>
+</div>
+<div class="caixa">
+<h3><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M9 14h6"/></svg>Què has de dur</h3>
+<ul class="llista">
+<li>Bolígraf.</li>
+<li>Paper de diferents tipus.</li>
+<li>Colors: carbonet, pastel…</li>
+<li>Un berenar que et faci il·lusió: el menjaràs a la tercera aturada i serà el punt de partida del repte.</li>
+<li>El mòbil carregat, per consultar aquest web, fer fotografies i crear la llista de cançons de la quarta aturada.</li>
+</ul>
+<p class="nota-petita">Et recomanam una carpeta rígida per poder escriure dret.</p>
+</div>
+<div class="caixa">
+<h3><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>Normes de la sortida</h3>
+<ul class="llista">
+<li>Anam tots junts: segueix sempre les indicacions del professorat.</li>
+<li>Respecta els espais que visitam, el patrimoni i les persones.</li>
+<li>No toquis elements privats ni fràgils.</li>
+<li>Fotografia llocs i detalls, mai persones que es puguin identificar.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="peu">
+  <div class="peu__in">
+    <p><strong>Palma en cinc sentits</strong> · Ruta literària de 4t d'ESO · Curs 2026-2027</p>
+    <p>Departaments de Llengua Catalana i Literatura i de Llengua Castellana i Literatura.</p>
+    <p>Darrera actualització: <span data-c="actualitzat">2 de desembre de 2026</span>.</p>
+  </div>
+</footer>
+<script src="js/configuracio.js"></script>
+<script src="js/web.js"></script>
+</body>
+</html>

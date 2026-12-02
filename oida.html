@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Oïda · Es Born · Palma en cinc sentits</title>
+<meta name="description" content="Aturada 4 de la ruta Palma en cinc sentits: oïda, Es Born.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="imatges/icona.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&amp;family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&amp;display=swap">
+<link rel="stylesheet" href="estils/estil.css">
+<script>try{var p=JSON.parse(localStorage.getItem("p5s-preferencies"))||{};if(p.sol)document.documentElement.classList.add("sol");if(p.gran)document.documentElement.classList.add("gran")}catch(e){}</script>
+</head>
+<body>
+<a class="salta" href="#contingut">Vés al contingut</a>
+<header class="cap">
+  <div class="cap__in">
+    <a class="marca" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 21C8 11 24 11 27 21" fill="none" stroke="#C9BBA3" stroke-width="1.6" stroke-dasharray="1.5 2.5" stroke-linecap="round"/><circle cx="5" cy="21" r="3.6" fill="#1F5F8B"/><circle cx="10" cy="13.6" r="3.6" fill="#8A4B14"/><circle cx="16" cy="11" r="3.6" fill="#4A6619"/><circle cx="22" cy="13.6" r="3.6" fill="#6B3D8A"/><circle cx="27" cy="21" r="3.6" fill="#8A2F4D"/></svg><span>Palma en cinc sentits</span></a>
+    <nav class="menu" id="menu" aria-label="Menú principal"><ul><li><a href="index.html">Inici</a></li><li><a href="index.html#ruta">La ruta</a></li><li><a href="recursos.html">Recursos literaris</a></li><li><a href="despres.html">Després de la ruta</a></li></ul></nav>
+    <div class="eines">
+      <button class="boto-eina" id="b-sol" type="button" aria-pressed="false" title="Més contrast per llegir a ple sol"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.9 4.9l1.4 1.4"/><path d="M17.7 17.7l1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.9 19.1l1.4-1.4"/><path d="M17.7 6.3l1.4-1.4"/></svg><span class="eina-text">Llum forta</span></button>
+      <button class="boto-eina" id="b-lletra" type="button" aria-pressed="false" title="Lletra més gran"><span aria-hidden="true">A+</span><span class="nomes-lector">Lletra gran</span></button>
+      <button class="boto-eina" id="b-menu" type="button" aria-expanded="false" aria-controls="menu"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg><span class="nomes-lector">Menú</span></button>
+    </div>
+  </div>
+</header>
+<nav class="sentits" aria-label="Les cinc aturades"><ol><li data-s="vista"><a href="vista.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></svg><span><span class="sentits__num">1. </span>Vista</span></a></li><li data-s="tacte"><a href="tacte.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg><span><span class="sentits__num">2. </span>Tacte</span></a></li><li data-s="gust"><a href="gust.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg><span><span class="sentits__num">3. </span>Gust</span></a></li><li data-s="oida"><a href="oida.html" aria-current="page"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg><span><span class="sentits__num">4. </span>Oïda</span></a></li><li data-s="olfacte"><a href="olfacte.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg><span><span class="sentits__num">5. </span>Olfacte</span></a></li></ol></nav>
+<div class="avis" role="status" data-opcional="avis" hidden><p data-text></p></div>
+<main id="contingut">
+<div data-s="oida">
+<section class="aturada-cap">
+<div class="contenidor aturada-cap__in">
+<span class="aturada-cap__icona"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg></span>
+<div>
+<p class="aturada-cap__pas">Aturada 4 de 5 · Oïda</p>
+<h1>Es Born</h1>
+<p class="aturada-cap__on">El passeig des Born</p>
+</div>
+</div>
+</section>
+<div class="contenidor aturada">
+<aside class="fitxa" aria-label="Dades de l'aturada">
+<dl class="dades">
+<div><dt>Sentit</dt><dd>Oïda</dd></div>
+<div><dt>Temps</dt><dd data-c="aturades.oida.temps">Per confirmar</dd></div>
+<div><dt>Escriu en</dt><dd data-c="aturades.oida.llengua">Per confirmar</dd></div>
+</dl>
+<div class="fitxa__botons">
+<a class="boto fitxa__mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Passeig%20des%20Born%2C%20Palma" rel="noopener"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><path d="M9.5 10a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0"/></svg>On és? Obre el mapa</a>
+<a class="boto boto--clar fitxa__imprimir" href="fitxa-oida.html"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></svg>Versió imprimible</a>
+</div>
+</aside>
+<article class="repte">
+<div class="caixa nota-prof" data-opcional="aturades.oida.nota" hidden style="margin-bottom:1.25rem"><p><strong>Nota del professorat:</strong> <span data-text></span></p></div>
+<p class="repte__lema">Escoltar la ciutat</p>
+<h2>Repte: «La banda sonora del Born»</h2>
+<p>Es Born és un dels passeigs més emblemàtics de Palma. Escolta&#x27;l i deixa que la música que et suggereix et porti cap a un poema.</p>
+<ol class="passes"><li>Situa&#x27;t en un lloc segur, tanca els ulls durant un minut i escolta el passeig.</li><li>Pensa quines cançons et fa venir al cap aquest espai.</li><li>Crea una llista a Spotify amb aquestes cançons i posa-li un títol. Si no tens Spotify, anota en paper el títol i l&#x27;intèrpret de cada cançó.</li><li>Escriu un poema en vers lliure, sense necessitat de rimar, inspirat en el Born i en la teva llista.</li></ol>
+
+<div class="graella">
+<div class="caixa"><h3>Què has de fer en paper</h3><ul class="lliurar"><li><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Una llista de cançons amb títol (a Spotify o en paper).</span></li><li><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Un poema en vers lliure, sense necessitat de rimar.</span></li></ul></div>
+<div class="caixa caixa--suau"><h3>Objectiu literari</h3><p>Escriure en vers lliure i donar ritme al poema sense rima, amb repeticions, pauses i imatges sonores.</p></div>
+</div>
+
+<section class="recursos-aturada" aria-labelledby="rec-oida">
+<h2 id="rec-oida">Recursos literaris per a aquest repte</h2>
+<div class="recursos"><article class="caixa recurs"><h4>El vers lliure</h4><p>Vers que no segueix cap mesura fixa ni necessita rimar. El ritme neix de la llargària de cada vers, de les pauses, de les repeticions i de com distribuïm les paraules en línies.</p><p class="exemple"><b>Exemple</b>El Born camina sense pressa / sota les fulles. / Una guitarra / li aprèn el nom.</p></article><article class="caixa recurs"><h4>El vers i l&#x27;estrofa</h4><p>Cada línia d'un poema és un <em>vers</em>. Un grup de versos separat dels altres per un espai és una <em>estrofa</em>. Un poema de vuit versos pot ser una sola estrofa o diverses.</p></article><article class="caixa recurs"><h4>La repetició i l&#x27;anàfora</h4><p>Repetir paraules o estructures dona ritme i insisteix en una idea. Quan la repetició es fa al començament de diversos versos, s'anomena <em>anàfora</em>.</p><p class="exemple"><b>Exemple</b>Passen les veus, / passen les bicicletes, / passa la ciutat sencera.</p></article><article class="caixa recurs"><h4>L&#x27;onomatopeia</h4><p>Paraula que imita un so real.</p><p class="exemple"><b>Exemple</b>El nyic-nyic d&#x27;una bicicleta, el tic-tac del rellotge, el xap-xap de l&#x27;aigua.</p></article><article class="caixa recurs"><h4>L&#x27;al·literació</h4><p>Repetició d'un mateix so, sobretot consonàntic, en paraules properes, per crear un efecte musical.</p><p class="exemple"><b>Exemple</b>Remor de rodes i de rialles pel Born.</p></article></div>
+<p class="nota-petita">Tots els recursos de la ruta són a <a href="recursos.html">Recursos literaris</a>.</p>
+</section>
+<button class="boto boto-feta" type="button" data-feta="oida" aria-pressed="false"><svg class="icona" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-text>Marca l'aturada com a feta</span></button>
+<nav class="navegacio" aria-label="Navegació entre aturades"><a href="gust.html"><small>← Aturada anterior</small><strong>3. Gust</strong></a><a class="navegacio__seg" href="olfacte.html"><small>Següent aturada →</small><strong>5. Olfacte</strong></a></nav>
+</article>
+</div>
+</div>
+</main>
+<footer class="peu">
+  <div class="peu__in">
+    <p><strong>Palma en cinc sentits</strong> · Ruta literària de 4t d'ESO · Curs 2026-2027</p>
+    <p>Departaments de Llengua Catalana i Literatura i de Llengua Castellana i Literatura.</p>
+    <p>Darrera actualització: <span data-c="actualitzat">2 de desembre de 2026</span>.</p>
+  </div>
+</footer>
+<script src="js/configuracio.js"></script>
+<script src="js/web.js"></script>
+</body>
+</html>
