@@ -1,0 +1,122 @@
+/* =====================================================================
+   FITXA.CSS — versió imprimible de cada aturada (full A4).
+   A la pantalla es veu com un full de paper; en imprimir, surt en A4
+   en blanc i negre, sense botons.
+   ===================================================================== */
+:root {
+  color-scheme: light;
+  --tinta: #111111;
+  --gris: #4A4A4A;
+  --linia: #8F8F8F;
+  --suau: #F1F1F1;
+  --titols: "Fraunces", "Gelasio", Georgia, "Times New Roman", serif;
+  --text: "Atkinson Hyperlegible", "Fira Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+[data-s="vista"]   { --c: #1F5F8B; }
+[data-s="tacte"]   { --c: #8A4B14; }
+[data-s="gust"]    { --c: #4A6619; }
+[data-s="oida"]    { --c: #6B3D8A; }
+[data-s="olfacte"] { --c: #8A2F4D; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #E4DED2; color: var(--tinta); font: 16px/1.5 var(--text); }
+:focus-visible { outline: 3px solid #B54708; outline-offset: 3px; border-radius: 4px; }
+.nomes-lector { position: absolute !important; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.icona { width: 1.4em; height: 1.4em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* ------------------------------------------- Barra d'eines (no s'imprimeix) */
+.barra { position: sticky; top: 0; z-index: 10; background: #FBF7EF; border-bottom: 1px solid #D6CBB8; }
+.barra__in { max-width: 210mm; margin: 0 auto; padding: 0.75rem 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+.barra a, .barra button, .barra label {
+  display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.45rem 1rem;
+  border-radius: 999px; border: 2px solid #1E2A32; font: 700 1rem var(--text); text-decoration: none; cursor: pointer;
+}
+.barra a { color: #1E2A32; background: transparent; }
+.barra button { color: #FBF7EF; background: #1E2A32; margin-left: auto; }
+.barra button:hover { background: #000; }
+.barra label { border-color: #D6CBB8; background: #fff; color: #1E2A32; font-weight: 400; }
+.barra input { width: 1.25rem; height: 1.25rem; accent-color: #1E2A32; margin: 0; }
+.barra__nota { flex-basis: 100%; margin: 0; font-size: 0.9rem; color: #4F4A42; }
+@media (max-width: 40rem) { .barra button { margin-left: 0; } }
+
+/* ------------------------------------------- El full */
+.fulls { padding: 1.5rem 1rem 3rem; display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 210mm); justify-content: center; }
+.full {
+  width: 210mm; max-width: 100%; min-height: 297mm; background: #fff; padding: 14mm 15mm 12mm;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.14); font-size: 10.5pt; line-height: 1.45;
+  display: flex; flex-direction: column;
+}
+@media (max-width: 40rem) { .full { min-height: 0; padding: 1.25rem 1rem; font-size: 1rem; } .fulls { padding: 1rem 0.5rem 2rem; } }
+.sense-espai .full--espai { display: none; }
+
+.full__cap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 1rem; padding-bottom: 2.5mm; border-bottom: 1.5pt solid var(--tinta); font-size: 9pt; color: var(--gris); }
+.full__cap strong { color: var(--tinta); }
+.full__dades { display: flex; gap: 6mm; margin: 3.5mm 0 4mm; font-size: 10pt; }
+.camp { display: flex; flex: 1; gap: 2mm; white-space: nowrap; align-items: flex-end; }
+.camp::after { content: ""; flex: 1; border-bottom: 0.75pt solid var(--tinta); min-width: 10mm; }
+.camp--nom { flex: 3; }
+@media (max-width: 40rem) { .full__dades { flex-direction: column; gap: 4mm; } .camp--nom { flex: 1; } .camp { min-height: 1.75rem; } }
+
+.full__titol { display: flex; align-items: center; gap: 4mm; margin-bottom: 3mm; }
+.full__icona { width: 15mm; height: 15mm; border-radius: 50%; border: 1.5pt solid var(--c); color: var(--c); display: grid; place-items: center; flex: none; }
+.full__icona .icona { width: 8.5mm; height: 8.5mm; }
+.full__pas { margin: 0; font-weight: 700; color: var(--c); font-size: 10pt; }
+.full h1 { margin: 0; font: 700 21pt/1.1 var(--titols); }
+.full__on { margin: 0.5mm 0 0; color: var(--gris); }
+
+.full__info { display: flex; flex-wrap: wrap; gap: 1mm 7mm; margin: 0 0 4mm; padding: 2.5mm 3.5mm; background: var(--suau); border-radius: 2mm; }
+.full__info div { display: flex; gap: 1.5mm; }
+.full__info dt { color: var(--gris); }
+.full__info dt::after { content: ":"; }
+.full__info dd { margin: 0; font-weight: 700; }
+
+.full h2 { font: 700 13pt/1.2 var(--titols); margin: 3.5mm 0 1.5mm; break-after: avoid; }
+.full h3 { font: 700 10.5pt/1.3 var(--text); margin: 0 0 1mm; break-after: avoid; }
+.full p { margin: 0 0 2mm; }
+.full__lema { margin: 0 !important; font-weight: 700; color: var(--c); }
+
+.full .passes { margin: 2mm 0 3mm; padding: 0; list-style: none; counter-reset: pas; display: grid; gap: 1.5mm; }
+.full .passes li { counter-increment: pas; position: relative; padding-left: 8.5mm; break-inside: avoid; }
+.full .passes li::before { content: counter(pas); position: absolute; left: 0; top: 0.1mm; width: 5.6mm; height: 5.6mm; border-radius: 50%; border: 1pt solid var(--tinta); display: grid; place-items: center; font-weight: 700; font-size: 9pt; }
+.full__frase { margin: 0 0 3mm; padding: 2.5mm 3.5mm; border: 1pt solid var(--tinta); border-radius: 2mm; font: italic 700 12pt var(--titols); }
+.full__frase span { display: block; font: 700 8.5pt var(--text); color: var(--gris); font-style: normal; }
+
+.dues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; margin-top: 1mm; }
+@media (max-width: 40rem) { .dues { grid-template-columns: minmax(0, 1fr); } }
+.quadre { border: 0.75pt solid var(--linia); border-radius: 2mm; padding: 2.5mm 3.5mm; break-inside: avoid; }
+.quadre ul { margin: 0; padding-left: 4.5mm; }
+.quadre li { margin-bottom: 0.8mm; }
+.quadre--norma { margin-top: 3mm; background: var(--suau); border-color: var(--suau); }
+
+.full .recursos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5mm; }
+@media (max-width: 40rem) { .full .recursos { grid-template-columns: minmax(0, 1fr); } }
+.full .recurs { border: 0.75pt solid var(--linia); border-radius: 2mm; padding: 2mm 3mm; break-inside: avoid; font-size: 9pt; line-height: 1.35; }
+.full .recurs h4 { margin: 0 0 0.8mm; font: 700 10.5pt var(--titols); }
+.full .recurs p { margin: 0 0 1mm; }
+.full .exemple { margin: 1.5mm 0 0 !important; padding: 1.5mm 2.5mm; background: var(--suau); border-radius: 1.5mm; font-style: italic; }
+.full .exemple b { font-style: normal; display: block; font-size: 8pt; color: var(--gris); }
+
+.full__peu { margin-top: auto; padding-top: 4mm; font-size: 8pt; color: var(--gris); display: flex; justify-content: space-between; gap: 4mm; }
+
+/* ------------------------------------------- Espai per escriure */
+.espai { margin-bottom: 4mm; break-inside: avoid; }
+.espai h3 { font-size: 10.5pt; margin-bottom: 1mm; }
+.linies { display: grid; }
+.linia { height: 9mm; border-bottom: 0.5pt solid var(--linia); display: flex; align-items: flex-end; padding-bottom: 1mm; font-style: italic; color: var(--gris); }
+.numerades { margin: 0; padding: 0; list-style: none; counter-reset: n; }
+.numerades li { counter-increment: n; height: 9mm; border-bottom: 0.5pt solid var(--linia); display: flex; align-items: flex-end; padding-bottom: 1mm; }
+.numerades li::before { content: counter(n) "."; width: 7mm; color: var(--gris); font-size: 9pt; }
+.marc { border: 0.75pt dashed var(--linia); border-radius: 2mm; }
+
+/* ------------------------------------------- Impressió */
+@page { size: A4; margin: 12mm 14mm 10mm; }
+@media print {
+  body { background: #fff; }
+  .barra { display: none !important; }
+  .fulls { padding: 0; display: block; }
+  .full { display: block; width: auto; max-width: none; min-height: 0; box-shadow: none; padding: 0; font-size: 10pt; line-height: 1.4; }
+  .full--espai { break-before: page; }
+  .full .recursos--molts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .full__peu { margin-top: 3mm; padding-top: 0; }
+  a { color: inherit; text-decoration: none; }
+}
